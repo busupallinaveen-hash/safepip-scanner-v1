@@ -28,3 +28,4 @@ safe-pip scan pycrypto --fail-on warn
 
 - Requires `requests` at runtime — cannot scan `requests` itself without circular dependency
 - No scan cache — every scan hits the network
+"# safe-pip-scanner-v1.0" 
